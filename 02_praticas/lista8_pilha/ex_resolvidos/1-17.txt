@@ -1,81 +1,14 @@
 LISTA 8 - PILHAS
 EXERCICIOS RESOLVIDOS (1 A 17)
 
-Os exercicios 1 a 10 usam a implementacao-base abaixo. Depois da base, cada
-secao mostra somente o codigo novo ou o main necessario para o exercicio.
-
-===============================================================================
-BASE PARA OS EXERCICIOS 01 A 10 - PILHA DE INTEIROS
-===============================================================================
-
-#include <stdio.h>
-#include <stdlib.h>
-
-#define CAPACIDADE 100
-
-typedef struct pilha {
-    int dados[CAPACIDADE];
-    int topo;
-} Pilha;
-
-Pilha *cria(void) {
-    Pilha *p = malloc(sizeof *p);
-
-    if (p != NULL) {
-        p->topo = 0;
-    }
-
-    return p;
-}
-
-void destroi(Pilha *p) {
-    free(p);
-}
-
-int esta_vazia(const Pilha *p) {
-    return p->topo == 0;
-}
-
-int esta_cheia(const Pilha *p) {
-    return p->topo == CAPACIDADE;
-}
-
-int tamanho(const Pilha *p) {
-    return p->topo;
-}
-
-int empilha(Pilha *p, int valor) {
-    if (esta_cheia(p)) {
-        return 0;
-    }
-
-    p->dados[p->topo] = valor;
-    p->topo++;
-    return 1;
-}
-
-int desempilha(Pilha *p, int *valor) {
-    if (esta_vazia(p)) {
-        return 0;
-    }
-
-    p->topo--;
-    *valor = p->dados[p->topo];
-    return 1;
-}
-
-int topo(const Pilha *p, int *valor) {
-    if (esta_vazia(p)) {
-        return 0;
-    }
-
-    *valor = p->dados[p->topo - 1];
-    return 1;
-}
-
 ===============================================================================
 EXERCICIO 01 - Programa de teste
 ===============================================================================
+
+Enunciado:
+Escreva uma função main que crie uma pilha, empilhe os valores 3, 7, 1 e 9,
+imprima o tamanho, desempilhe e imprima todos os elementos (um por linha) e,
+por fim, destrua a pilha. Confirme que a ordem de remoção é 9, 1, 7, 3.
 
 int main(void) {
     Pilha *p = cria();
@@ -107,6 +40,11 @@ Saida: 9, 1, 7 e 3, confirmando a ordem LIFO.
 EXERCICIO 02 - Consultar o topo sem remover
 ===============================================================================
 
+Enunciado:
+Implemente int topo(struct pilha *p), que devolve o elemento do topo sem
+desempilhá-lo. A pilha deve continuar exatamente igual depois da chamada.
+Trate o caso de pilha vazia.
+
 int topo(const Pilha *p, int *valor) {
     if (esta_vazia(p)) {
         return 0;
@@ -130,6 +68,11 @@ A quantidade de elementos nao e alterada.
 ===============================================================================
 EXERCICIO 03 - Verificar pilha vazia e pilha cheia
 ===============================================================================
+
+Enunciado:
+Implemente int esta_vazia(struct pilha *p) e int esta_cheia(struct pilha *p),
+que devolvem 1 (verdadeiro) ou 0 (falso). Depois, reescreva empilha e desempilha
+usando essas funções em vez de comparar topo com números diretamente.
 
 int esta_vazia(const Pilha *p) {
     return p->topo == 0;
@@ -163,6 +106,11 @@ int desempilha(Pilha *p, int *valor) {
 EXERCICIO 04 - Esvaziar uma pilha
 ===============================================================================
 
+Enunciado:
+Implemente void esvazia(struct pilha *p), que remove todos os elementos da
+pilha, deixando-a vazia sem destruí-la. Ela deve poder ser usada normalmente
+depois.
+
 void esvazia(Pilha *p) {
     int valor;
 
@@ -176,6 +124,10 @@ A pilha continua alocada e pode receber novos valores depois da chamada.
 ===============================================================================
 EXERCICIO 05 - Imprimir uma pilha sem destrui-la
 ===============================================================================
+
+Enunciado:
+Implemente void imprime(struct pilha *p), que imprime os elementos do topo até
+o fundo sem alterar a pilha ao final. Dica: use uma pilha auxiliar.
 
 void imprime(Pilha *p) {
     Pilha *auxiliar = cria();
@@ -201,6 +153,10 @@ void imprime(Pilha *p) {
 ===============================================================================
 EXERCICIO 06 - Copiar uma pilha
 ===============================================================================
+
+Enunciado:
+Implemente struct pilha *copia(struct pilha *p), que devolve uma nova pilha com
+os mesmos elementos, na mesma ordem, sem modificar a original.
 
 Pilha *copia(Pilha *p) {
     Pilha *auxiliar = cria();
@@ -229,6 +185,11 @@ Pilha *copia(Pilha *p) {
 ===============================================================================
 EXERCICIO 07 - Verificar se duas pilhas sao iguais
 ===============================================================================
+
+Enunciado:
+Implemente int iguais(struct pilha *a, struct pilha *b), que devolve verdadeiro
+se as duas pilhas têm os mesmos elementos, na mesma ordem. Ao final, as pilhas a
+e b devem permanecer intactas.
 
 int iguais(Pilha *a, Pilha *b) {
     if (tamanho(a) != tamanho(b)) {
@@ -273,6 +234,11 @@ int iguais(Pilha *a, Pilha *b) {
 EXERCICIO 08 - Inverter uma pilha
 ===============================================================================
 
+Enunciado:
+Implemente void inverte(struct pilha *p), que inverte a ordem dos elementos. O
+que estava no fundo deve passar para o topo. Use apenas pilhas auxiliares, sem
+acessar o vetor diretamente.
+
 void inverte(Pilha *p) {
     Pilha *auxiliar_a = cria();
     Pilha *auxiliar_b = cria();
@@ -302,6 +268,10 @@ void inverte(Pilha *p) {
 ===============================================================================
 EXERCICIO 09 - Inverter uma string
 ===============================================================================
+
+Enunciado:
+Leia uma palavra do teclado e use uma pilha para imprimi-la ao contrário.
+Exemplo: pilha deve resultar em ahlip.
 
 #include <stdio.h>
 
@@ -334,6 +304,11 @@ int main(void) {
 EXERCICIO 10 - Ordenar uma pilha
 ===============================================================================
 
+Enunciado:
+Implemente void ordena(struct pilha *p), que ordena os elementos de forma
+crescente, com o menor no topo, usando apenas uma pilha auxiliar e as operações
+de pilha. Não use vetor extra nem funções de ordenação prontas.
+
 void ordena(Pilha *p) {
     Pilha *auxiliar = cria();
 
@@ -365,6 +340,11 @@ Ao final, o menor elemento fica no topo da pilha original.
 ===============================================================================
 EXERCICIO 11 - Verificar parenteses balanceados
 ===============================================================================
+
+Enunciado:
+Escreva int balanceada(const char *s), que recebe uma expressão contendo (), []
+e {} e devolve verdadeiro se todos os símbolos de abertura possuem fechamento
+correto e na ordem certa. Exemplos: "(a+[b*c])" é válida e "(a+[b)]" não é.
 
 #include <stdio.h>
 
@@ -422,6 +402,11 @@ int main(void) {
 EXERCICIO 12 - Verificar palindromo
 ===============================================================================
 
+Enunciado:
+Usando uma pilha, escreva int palindromo(const char *s), que verifica se uma
+sequência de caracteres é a mesma quando lida de trás para frente. Exemplo:
+"arara" é um palíndromo.
+
 #include <stdio.h>
 #include <string.h>
 
@@ -465,6 +450,11 @@ int main(void) {
 ===============================================================================
 EXERCICIO 13 - Converter decimal para binario e para outras bases
 ===============================================================================
+
+Enunciado:
+Escreva void decimal_para_binario(int n), que imprime a representação binária
+de n usando uma pilha para inverter a ordem dos restos das divisões por 2.
+Depois, generalize a solução para uma base b qualquer, de 2 a 16.
 
 #include <stdio.h>
 
@@ -527,6 +517,12 @@ int main(void) {
 ===============================================================================
 EXERCICIO 14 - Avaliar uma expressao pos-fixada
 ===============================================================================
+
+Enunciado:
+Escreva int avalia_posfixa(const char *expr), que avalia uma expressão em
+notação pós-fixada, com operandos de um dígito e os operadores +, -, * e /.
+Ao ler número, empilhe; ao ler operador, desempilhe dois operandos, aplique-o e
+empilhe o resultado. Exemplo: "5 1 2 + 4 * + 3 -" resulta em 14.
 
 #include <ctype.h>
 #include <stdio.h>
@@ -595,6 +591,11 @@ int main(void) {
 EXERCICIO 15 - Verificar uma sequencia de push e pop
 ===============================================================================
 
+Enunciado:
+Receba uma sequência como "E5 E3 D E7 D D", em que E5 significa empilhar 5 e
+D significa desempilhar. Execute a sequência e imprima o valor removido em cada
+D. Detecte e informe tentativas de desempilhar uma pilha vazia.
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -641,6 +642,11 @@ int main(void) {
 ===============================================================================
 EXERCICIO 16 - Implementar uma pilha do minimo
 ===============================================================================
+
+Enunciado:
+Projete uma pilha que, além de empilha e desempilha, ofereça a função
+int minimo(struct pilha_min *p), que devolve o menor elemento da pilha em tempo
+constante. Dica: mantenha uma segunda pilha com os mínimos.
 
 #include <stdio.h>
 
@@ -707,6 +713,12 @@ int minimo(PilhaMin *p) {
 ===============================================================================
 EXERCICIO 17 - Converter expressao infixa para pos-fixada
 ===============================================================================
+
+Enunciado:
+Escreva void infixa_para_posfixa(const char *in, char *out), que converte uma
+expressão infixa, como "3+4*2", para pós-fixada, como "3 4 2 * +", respeitando
+precedência e parênteses. Use uma pilha de operadores (shunting-yard) e combine
+com o exercício de avaliação pós-fixada.
 
 #include <ctype.h>
 #include <stdio.h>
