@@ -98,7 +98,7 @@ Toda vez que o usuário rodar o compilador C (`gcc`) em um arquivo de práticas:
 - `02_praticas/` contém as resoluções, tentativas e anotações produzidas durante a prática. Cada lista possui uma pasta cujo nome indica o assunto principal.
 - `03_material_extra/` contém fontes externas. Referências oficiais ou páginas do cppreference ficam em `doc_c_oficial/`; materiais auxiliares ficam em `doc_auxiliares/`.
 - `index.md` é o ponto de entrada para localizar explicações, fontes e materiais.
-- `log.md` registra ingestões de fontes, perguntas relevantes e revisões do conteúdo.
+- `log.md` registra ingestões de fontes, perguntas documentadas a pedido do usuário e revisões do conteúdo.
 - As regras no início deste arquivo são obrigatórias para criação de exercícios, compilação, executáveis e commits.
 
 ## Relação entre níveis, materiais e práticas
@@ -154,7 +154,8 @@ Os nomes da coluna **Explicação** são relativos a `01_explicacao_da_ia/`; os 
 2. Ler primeiro a explicação correspondente em `01_explicacao_da_ia/`.
 3. Consultar as fontes de `00_material_aula_ifmg/` ou `03_material_extra/` quando for necessário confirmar detalhes.
 4. Sintetizar a resposta apontando os arquivos usados como referência.
-5. Quando a resposta acrescentar conteúdo duradouro ao projeto, atualizar a página do nível correspondente e registrar em `log.md` no formato `## [YYYY-MM-DD] query | Pergunta resumida`.
+5. Uma pergunta feita no chat, por si só, não autoriza alterações em arquivos. Responder sem modificar materiais, práticas, `index.md`, `log.md` ou outros arquivos, a menos que o usuário peça explicitamente para registrar ou atualizar o conteúdo.
+6. Quando o usuário pedir para incorporar a resposta ao material, atualizar a página do nível correspondente e registrar em `log.md` no formato `## [YYYY-MM-DD] query | Pergunta resumida`.
 
 ### Trabalhar em uma prática
 
