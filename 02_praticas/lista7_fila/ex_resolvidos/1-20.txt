@@ -1,87 +1,14 @@
 LISTA 7 - FILAS
 EXERCICIOS RESOLVIDOS (1 A 20)
 
-Os exercicios 1 a 10 usam a implementacao-base abaixo. Depois da base, cada
-secao mostra somente o codigo novo ou o main necessario para o exercicio.
-
-===============================================================================
-BASE PARA OS EXERCICIOS 01 A 10 - FILA CIRCULAR DE INTEIROS
-===============================================================================
-
-#include <stdio.h>
-#include <stdlib.h>
-
-#define CAPACIDADE 100
-
-typedef struct fila {
-    int dados[CAPACIDADE];
-    int primeiro;
-    int ultimo;
-    int quantidade;
-} Fila;
-
-Fila *cria(void) {
-    Fila *f = malloc(sizeof *f);
-
-    if (f != NULL) {
-        f->primeiro = 0;
-        f->ultimo = 0;
-        f->quantidade = 0;
-    }
-
-    return f;
-}
-
-void destroi(Fila *f) {
-    free(f);
-}
-
-int esta_vazia(const Fila *f) {
-    return f->quantidade == 0;
-}
-
-int esta_cheia(const Fila *f) {
-    return f->quantidade == CAPACIDADE;
-}
-
-int tamanho(const Fila *f) {
-    return f->quantidade;
-}
-
-int enfilera(Fila *f, int valor) {
-    if (esta_cheia(f)) {
-        return 0;
-    }
-
-    f->dados[f->ultimo] = valor;
-    f->ultimo = (f->ultimo + 1) % CAPACIDADE;
-    f->quantidade++;
-    return 1;
-}
-
-int desenfilera(Fila *f, int *valor) {
-    if (esta_vazia(f)) {
-        return 0;
-    }
-
-    *valor = f->dados[f->primeiro];
-    f->primeiro = (f->primeiro + 1) % CAPACIDADE;
-    f->quantidade--;
-    return 1;
-}
-
-int frente(const Fila *f, int *valor) {
-    if (esta_vazia(f)) {
-        return 0;
-    }
-
-    *valor = f->dados[f->primeiro];
-    return 1;
-}
-
 ===============================================================================
 EXERCICIO 01 - Programa de teste
 ===============================================================================
+
+Enunciado:
+Escreva uma função main que crie uma fila, enfileire os valores 3, 7, 1 e 9,
+imprima o tamanho, desenfileire e imprima todos os elementos (um por linha) e,
+por fim, destrua a fila. Confirme que a ordem de remoção é 3, 7, 1, 9.
 
 int main(void) {
     Fila *f = cria();
@@ -113,6 +40,11 @@ Saida: 3, 7, 1 e 9, confirmando a ordem FIFO.
 EXERCICIO 02 - Consultar a frente sem remover
 ===============================================================================
 
+Enunciado:
+Implemente int frente(struct fila *f), que devolve o elemento do início da fila
+sem desenfileirá-lo. A fila deve continuar exatamente igual depois da chamada.
+Trate o caso de fila vazia.
+
 int frente(const Fila *f, int *valor) {
     if (esta_vazia(f)) {
         return 0;
@@ -136,6 +68,11 @@ O indice primeiro e a quantidade nao sao alterados.
 ===============================================================================
 EXERCICIO 03 - Verificar fila vazia e fila cheia
 ===============================================================================
+
+Enunciado:
+Implemente int esta_vazia(struct fila *f) e int esta_cheia(struct fila *f),
+que devolvem 1 (verdadeiro) ou 0 (falso). Depois, reescreva enfilera e
+desenfilera usando essas funções em vez de comparar os índices diretamente.
 
 int esta_vazia(const Fila *f) {
     return f->quantidade == 0;
@@ -171,6 +108,10 @@ int desenfilera(Fila *f, int *valor) {
 EXERCICIO 04 - Esvaziar uma fila
 ===============================================================================
 
+Enunciado:
+Implemente void esvazia(struct fila *f), que remove todos os elementos da fila,
+deixando-a vazia sem destruí-la. Ela deve poder ser usada normalmente depois.
+
 void esvazia(Fila *f) {
     int valor;
 
@@ -184,6 +125,11 @@ Depois da chamada, a estrutura continua alocada e pode receber novos valores.
 ===============================================================================
 EXERCICIO 05 - Imprimir uma fila sem destrui-la
 ===============================================================================
+
+Enunciado:
+Implemente void imprime(struct fila *f), que imprime os elementos do início até
+o fim sem alterar a fila ao final. Considere corretamente o arranjo circular,
+pois ultimo pode estar antes de primeiro no vetor.
 
 void imprime(Fila *f) {
     int quantidade_inicial = tamanho(f);
@@ -204,6 +150,10 @@ a volta no vetor circular.
 ===============================================================================
 EXERCICIO 06 - Copiar uma fila
 ===============================================================================
+
+Enunciado:
+Implemente struct fila *copia(struct fila *f), que devolve uma nova fila com os
+mesmos elementos, na mesma ordem, sem modificar a original.
 
 Fila *copia(Fila *f) {
     Fila *nova = cria();
@@ -227,6 +177,11 @@ Fila *copia(Fila *f) {
 ===============================================================================
 EXERCICIO 07 - Verificar se duas filas sao iguais
 ===============================================================================
+
+Enunciado:
+Implemente int iguais(struct fila *a, struct fila *b), que devolve verdadeiro se
+as duas filas têm os mesmos elementos, na mesma ordem. Ao final, as filas a e b
+devem permanecer intactas.
 
 int iguais(Fila *a, Fila *b) {
     if (tamanho(a) != tamanho(b)) {
@@ -257,6 +212,11 @@ int iguais(Fila *a, Fila *b) {
 EXERCICIO 08 - Inverter uma fila
 ===============================================================================
 
+Enunciado:
+Implemente void inverte(struct fila *f), que inverte a ordem dos elementos da
+fila. O elemento que estava no fim deve passar para o início. Dica: uma pilha
+auxiliar resolve isso de forma natural.
+
 typedef struct {
     int dados[CAPACIDADE];
     int topo;
@@ -282,6 +242,11 @@ void inverte(Fila *f) {
 ===============================================================================
 EXERCICIO 09 - Intercalar duas filas
 ===============================================================================
+
+Enunciado:
+Implemente struct fila *intercala(struct fila *a, struct fila *b), que devolve
+uma nova fila com os elementos de a e b alternados (a0, b0, a1, b1, ...). Se
+uma fila acabar antes, coloque o restante da outra no final.
 
 Fila *intercala(Fila *a, Fila *b) {
     if (tamanho(a) + tamanho(b) > CAPACIDADE) {
@@ -327,6 +292,11 @@ ultrapassar a capacidade da fila resultante.
 EXERCICIO 10 - Remover todas as ocorrencias de um valor
 ===============================================================================
 
+Enunciado:
+Implemente void remove_valor(struct fila *f, int v), que remove todas as
+ocorrências de v mantendo a ordem dos demais elementos. Use apenas operações de
+fila. Dica: utilize uma fila auxiliar.
+
 void remove_valor(Fila *f, int procurado) {
     Fila *auxiliar = cria();
 
@@ -351,6 +321,11 @@ void remove_valor(Fila *f, int procurado) {
 ===============================================================================
 EXERCICIO 11 - Simular uma fila de atendimento
 ===============================================================================
+
+Enunciado:
+Cada cliente é representado pelo tempo, em minutos, que leva para ser atendido.
+Leia vários clientes, enfileire-os e simule o atendimento em ordem de chegada,
+calculando o tempo médio de espera antes do início de cada atendimento.
 
 int main(void) {
     Fila *clientes = cria();
@@ -397,6 +372,11 @@ int main(void) {
 ===============================================================================
 EXERCICIO 12 - Gerar numeros binarios de 1 ate N
 ===============================================================================
+
+Enunciado:
+Usando apenas uma fila, gere e imprima as representações binárias dos números de
+1 até N. Enfileire "1"; a cada passo, desenfileire uma string s, imprima-a e
+enfileire s + "0" e s + "1". Para N = 5: 1, 10, 11, 100, 101.
 
 #include <stdio.h>
 #include <string.h>
@@ -479,6 +459,11 @@ int main(void) {
 EXERCICIO 13 - Simular o problema da batata quente
 ===============================================================================
 
+Enunciado:
+N crianças em roda, numeradas de 1 a N, passam uma batata. A cada k passagens,
+quem está com a batata sai. Usando uma fila circular, desenfileire e enfileire de
+volta k-1 vezes, elimine o próximo e imprima a ordem de eliminação e o vencedor.
+
 int main(void) {
     Fila *criancas = cria();
     int n;
@@ -527,6 +512,11 @@ int main(void) {
 ===============================================================================
 EXERCICIO 14 - Simular escalonamento round-robin
 ===============================================================================
+
+Enunciado:
+Você tem processos, cada um com um tempo total de CPU. Simule um escalonador
+round-robin com fatia de tempo (quantum) q: cada processo roda por até q e, se
+ainda tiver trabalho, volta ao fim da fila. Imprima a ordem de término.
 
 #include <stdio.h>
 
@@ -621,6 +611,11 @@ int main(void) {
 EXERCICIO 15 - Implementar uma fila circular
 ===============================================================================
 
+Enunciado:
+Implemente enfilera e desenfilera tratando corretamente a volta do índice e o
+problema de distinguir fila cheia de fila vazia quando primeiro == ultimo.
+Explique em comentário se sacrificou uma posição ou guardou um contador.
+
 #include <stdio.h>
 
 #define CAPACIDADE 10
@@ -669,6 +664,11 @@ Nenhuma posicao do vetor precisa ser sacrificada.
 ===============================================================================
 EXERCICIO 16 - Implementar uma fila usando duas pilhas
 ===============================================================================
+
+Enunciado:
+Implemente uma fila usando apenas duas pilhas, entrada e saida, e as operações de
+pilha. Garanta a ordem FIFO em enfilera e desenfilera. Informe também o custo
+amortizado de cada operação.
 
 #include <stdio.h>
 
@@ -746,6 +746,12 @@ de cada operacao e O(1).
 ===============================================================================
 EXERCICIO 17 - Implementar uma fila com ponteiros
 ===============================================================================
+
+Enunciado:
+Reimplemente a fila usando nós encadeados, mantendo a interface cria, enfilera,
+desenfilera, tamanho e destroi. Guarde ponteiros para o primeiro e o último nó
+para que inserção e remoção sejam O(1). Explique por que ultimo é importante e
+se essa versão ainda precisa testar fila cheia.
 
 #include <stdio.h>
 #include <stdlib.h>
@@ -833,6 +839,11 @@ de crescer se malloc falhar.
 EXERCICIO 18 - Implementar um deque
 ===============================================================================
 
+Enunciado:
+Implemente uma fila de duas pontas (deque), permitindo inserir e remover no
+início e no fim: insere_inicio, insere_fim, remove_inicio e remove_fim. Use
+arranjo circular ou ponteiros e comente a complexidade de cada operação.
+
 #include <stdio.h>
 
 #define CAPACIDADE 100
@@ -897,6 +908,11 @@ int remove_fim(Deque *d, int *valor) {
 ===============================================================================
 EXERCICIO 19 - Implementar uma fila generica
 ===============================================================================
+
+Enunciado:
+A partir da fila com ponteiros, generalize os nós para guardar void *dado.
+Implemente enfilera(struct fila *f, void *dado) e void *desenfilera(struct fila
+*f). No main, enfileire doubles alocados dinamicamente, recupere-os e libere-os.
 
 #include <stdio.h>
 #include <stdlib.h>
@@ -985,6 +1001,11 @@ int main(void) {
 ===============================================================================
 EXERCICIO 20 - Implementar uma fila de prioridade
 ===============================================================================
+
+Enunciado:
+Implemente uma fila em que cada elemento possui uma prioridade inteira e
+onde desenfilera remove o elemento de maior prioridade. Em caso de empate,
+mantenha a ordem de chegada. Comente a complexidade e possíveis melhorias.
 
 #include <stdio.h>
 
