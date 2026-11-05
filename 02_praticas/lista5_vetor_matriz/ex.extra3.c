@@ -8,8 +8,27 @@ maior valor.
 */
 
 #include <stdio.h>
+#define tam 30
 
 int main(){
+
+
+    int A[tam];
+    int maior = 0;
+
+
+    for(int i = 0 ; i < tam; i++){
+        printf("q[%d]: `", i);
+        scanf("%d", &A[i]);
+
+
+        if (A[i] > maior){
+            maior = A[i];
+        }
+
+    }
+
+    printf("maior: %d\n", maior);
 
 
     return 0;
