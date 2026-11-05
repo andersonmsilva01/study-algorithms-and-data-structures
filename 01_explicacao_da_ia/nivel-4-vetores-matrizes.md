@@ -3,7 +3,7 @@ titulo: Nível 4 — Vetores, Strings e Matrizes
 categoria: conceito
 tags: [vetores, arrays, matrizes, strings, avancado]
 fontes: [Declarations - cppreference.com.md, Null-terminated byte strings.md, lista5_extra.jpeg]
-atualizado: 2026-10-01
+atualizado: 2026-10-05
 ---
 
 # Nível 4 — Vetores, Strings e Matrizes
@@ -150,6 +150,19 @@ Considere o vetor `5 2 8 1`. Durante a primeira passada, acontece o seguinte:
 
 Ao terminar essa passada, o maior valor (`8`) chegou à última posição. Por isso, na próxima passada não é preciso comparar essa posição novamente. A cada nova passada, mais um elemento fica definitivamente em seu lugar no final do vetor.
 
+**A primeira passada termina em `2 5 1 8`, mas a ordenação continua até chegar a `1 2 5 8`.** Cada nova passada recomeça as comparações pelo início do vetor:
+
+```text
+Segunda passada (o 8 já está na posição definitiva):
+2 5 1 8  -> 2 e 5 já estão na ordem correta
+2 5 1 8  -> troca 5 e 1 -> 2 1 5 8
+
+Terceira passada (o 5 e o 8 já estão nas posições definitivas):
+2 1 5 8  -> troca 2 e 1 -> 1 2 5 8
+```
+
+O `1` é menor que o `5` e o `2`, mas, nessa versão que percorre da esquerda para a direita, uma troca não faz a comparação voltar para trás. Quando o `1` troca com o `8` na primeira passada, a comparação entre as posições anteriores já aconteceu. Ele só será comparado com o `5` na segunda passada e com o `2` na terceira. Assim, o `1` avança uma posição para a esquerda por passada neste exemplo.
+
 ### Explicação técnica
 
 O Bubble Sort usa dois laços:
@@ -221,6 +234,21 @@ As variáveis mais importantes são:
 - `i`: representa a posição do elemento que está sendo comparado;
 - `i + 1`: representa a posição do vizinho da direita;
 - `temporario`: guarda um valor durante a troca para que ele não seja perdido.
+
+**Por que a condição do laço externo é `passada < TAMANHO - 1`?**
+
+Para um vetor com pelo menos um elemento, `TAMANHO - 1` passadas são suficientes: cada passada coloca o maior elemento da parte ainda não ordenada em sua posição definitiva. Depois de colocar `TAMANHO - 1` elementos, sobra apenas o menor na primeira posição, que também estará correta. Não é necessária outra passada para esse elemento.
+
+No vetor `5 2 8 1`, há 4 elementos, então são suficientes 3 passadas. Como o contador começa em zero, a condição `passada < 3` permite:
+
+| Valor de `passada` | Condição | Ação |
+|---|---|---|
+| 0 | 0 < 3: verdadeira | Executa a 1ª passada. |
+| 1 | 1 < 3: verdadeira | Executa a 2ª passada. |
+| 2 | 2 < 3: verdadeira | Executa a 3ª passada. |
+| 3 | 3 < 3: falsa | Encerra o laço. |
+
+Portanto, os valores `0`, `1` e `2` representam **três execuções**. O exemplo fácil executa todas as `TAMANHO - 1` passadas mesmo se o vetor ficar ordenado antes; a versão intermediária pode parar antecipadamente ao completar uma passada sem trocas.
 
 #### 2. Intermediário — função e parada antecipada
 

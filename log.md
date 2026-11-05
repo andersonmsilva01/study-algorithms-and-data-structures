@@ -1,5 +1,13 @@
 # Log da Wiki
 
+## [2026-10-05] query | Por que o Bubble Sort usa TAMANHO - 1 passadas?
+
+Acrescentada ao exemplo fácil de `01_explicacao_da_ia/nivel-4-vetores-matrizes.md` a justificativa do limite do laço externo: após posicionar os maiores elementos, o menor já ocupa a posição restante. Incluída a contagem de três passadas com os valores 0, 1 e 2 e esclarecida a diferença entre o limite fixo e a parada antecipada.
+
+## [2026-10-05] query | Bubble Sort termina após a primeira passada?
+
+Complementado o exemplo de `01_explicacao_da_ia/nivel-4-vetores-matrizes.md` com a segunda e a terceira passadas do vetor `5 2 8 1`. Esclarecida a diferença entre terminar uma passada e concluir a ordenação, incluindo por que o `1` só é comparado com o `5` e o `2` nas passadas seguintes.
+
 ## [2026-10-01] query | Uso de const em parâmetro de vetor
 
 Explicado em `01_explicacao_da_ia/nivel-4-vetores-matrizes.md` que `const int vetor[]` permite a leitura dos elementos, mas impede que a função os altere por esse parâmetro. Registrada também a equivalência com `const int *vetor` em parâmetros e a diferença entre proteger o acesso da função e tornar o vetor original constante.
