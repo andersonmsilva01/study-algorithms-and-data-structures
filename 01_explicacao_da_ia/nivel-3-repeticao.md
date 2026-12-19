@@ -654,6 +654,26 @@ int main(void) {
 
 ---
 
+## Vídeos recomendados
+
+> [!tip] Como usar
+> Leia primeiro a seção do guia e depois assista ao vídeo correspondente. Se ficar alguma dúvida, volte ao guia. Todos os links foram conferidos em 19/12/2026.
+
+**Em português — canal Programação Descomplicada** (Prof. André Backes, UFU). Aulas curtas, uma ideia por vídeo, com código em C.
+
+| Vídeo | O que ajuda a entender |
+|---|---|
+| [Aula 18 — Comando while](https://www.youtube.com/watch?v=3pftIJjsk30) | `while` |
+| [Aula 19 — Comando for](https://www.youtube.com/watch?v=tlagnwiiIqE) | `for` |
+| [Aula 20 — Comando do-while](https://www.youtube.com/watch?v=VH6AycSgjN0) | `do-while` (útil para menus) |
+| [Aula 21 — Aninhamento de Repetições](https://www.youtube.com/watch?v=LXg3HtMbP8E) | Laço dentro de laço |
+| [Aula 22 — Comando break](https://www.youtube.com/watch?v=QKzIyC5wBxU) | Sair do laço com `break` |
+| [Aula 23 — Comando continue](https://www.youtube.com/watch?v=LK8DbKnImQI) | Pular uma volta com `continue` |
+
+Playlist do assunto: [Linguagem C — Comandos de Repetição](https://www.youtube.com/playlist?list=PL8iN9FQ7_jt5do6unj6ChD7T14hpcMgsk)
+
+---
+
 ## Ver também
 
 - [[nivel-2-condicionais]] — pré-requisito

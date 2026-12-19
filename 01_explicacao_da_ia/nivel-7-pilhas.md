@@ -565,6 +565,38 @@ ENCADEADA: tamanho flexível, ponteiros, acesso sequencial.
 
 O aprendizado mais importante não é decorar o código. É entender e manter os **invariantes**: na pilha, `topo` precisa representar corretamente a quantidade/próxima posição.
 
+## Vídeos recomendados
+
+> [!tip] Como usar
+> Leia primeiro a seção do guia e depois assista ao vídeo correspondente. Se ficar alguma dúvida, volte ao guia. Todos os links foram conferidos em 19/12/2026.
+
+**Em português — canal Programação Descomplicada** (Prof. André Backes, UFU). Aulas curtas, uma ideia por vídeo, com código em C.
+
+| Vídeo | O que ajuda a entender |
+|---|---|
+| [Pilha Estática (animação)](https://www.youtube.com/watch?v=VteYpKjIW6w) | Animação: pilha com vetor funcionando passo a passo |
+| [Pilha Dinâmica (animação)](https://www.youtube.com/watch?v=KFdNU1faErM) | Animação: pilha com nós encadeados |
+| [Aula 01 — TAD (Tipo Abstrato de Dado)](https://www.youtube.com/watch?v=bryesHll0vY) | TAD: por que usar só as funções da estrutura |
+| [Aula 38 — Pilha: Definição](https://www.youtube.com/watch?v=2RCrd7gOUMM) | Conceito de pilha e LIFO |
+| [Aula 39 — Criando e Destruindo uma Pilha Estática](https://www.youtube.com/watch?v=OIQJL-K2SUI) | Criar e destruir pilha com vetor |
+| [Aula 40 — Informações da Pilha Estática](https://www.youtube.com/watch?v=X_-paXn4At8) | Tamanho, cheia e vazia |
+| [Aula 41 — Inserção e Remoção na Pilha Estática](https://www.youtube.com/watch?v=n7fKiYoCvUo) | Empilhar e desempilhar com vetor |
+| [Aula 42 — Criando e Destruindo uma Pilha Dinâmica](https://www.youtube.com/watch?v=9GGJH2sjOac) | Pilha com nós (alocação dinâmica) |
+| [Aula 44 — Inserção e Remoção na Pilha Dinâmica](https://www.youtube.com/watch?v=06sqFaB3gU0) | Empilhar e desempilhar com nós |
+
+Playlists: [Estrutura de Dados em C — Curso Completo](https://www.youtube.com/playlist?list=PL8iN9FQ7_jt6H5m4Gm0H89sybzR9yaaka) (pilha nas aulas 38 a 44) e [Animações](https://www.youtube.com/playlist?list=PL8iN9FQ7_jt5ODMi3uD36ZgDf3DPtqXeM)
+
+**Complemento — CS50 em português** (canal oficial do CS50, curso de Introdução à Ciência da Computação de Harvard). Aula longa, ótima para ver o assunto com outra abordagem.
+
+| Vídeo | O que ajuda a entender |
+|---|---|
+| [Aula 5 — Estruturas de Dados](https://www.youtube.com/watch?v=pttqNxchp9k) | Pilhas, filas e listas encadeadas com exemplos visuais |
+
+> [!note] Diferença em relação à lista
+> O código dos vídeos pode usar nomes de campos e uma organização diferentes dos da lista (por exemplo, a estrutura separada em arquivos `.h` e `.c`). Foque na ideia e nas operações, que são as mesmas do guia.
+
+---
+
 ## Ver também
 
 - [[nivel-8-filas]] e [[nivel-9-listas]] — as outras estruturas da mesma aula

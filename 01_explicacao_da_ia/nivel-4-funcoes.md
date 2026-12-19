@@ -405,6 +405,34 @@ void incrementar(void) {
 
 ---
 
+## Vídeos recomendados
+
+> [!tip] Como usar
+> Leia primeiro a seção do guia e depois assista ao vídeo correspondente. Se ficar alguma dúvida, volte ao guia. Todos os links foram conferidos em 19/12/2026.
+
+**Em português — canal Programação Descomplicada** (Prof. André Backes, UFU). Aulas curtas, uma ideia por vídeo, com código em C.
+
+| Vídeo | O que ajuda a entender |
+|---|---|
+| [Aula 43 — Função: Visão Geral](https://www.youtube.com/watch?v=OrF2ydZIELk) | O que é uma função e por que usar |
+| [Aula 44 — Parâmetros da função](https://www.youtube.com/watch?v=5BBD_IfFUtk) | Parâmetros |
+| [Aula 46 — Retorno de uma Função](https://www.youtube.com/watch?v=E3zGQKc0BX4) | `return` e tipo de retorno |
+| [Aula 47 — Função: Passagem por Valor](https://www.youtube.com/watch?v=4Astcs8IW3s) | Passagem por valor (cópia) |
+| [Aula 48 — Função: Passagem por Referência](https://www.youtube.com/watch?v=E-r4WkkwbVI) | Passagem por referência (ponteiro) |
+| [Aula 55 — Ponteiros: Conceitos](https://www.youtube.com/watch?v=SJzd9x2S2yg) | O que é um ponteiro |
+| [Aula 56 — Ponteiros: Operações](https://www.youtube.com/watch?v=cg1mnWupbTE) | `&` e `*` na prática |
+| [Aula 51 — Recursão: definição](https://www.youtube.com/watch?v=T2gTc5u-i1o) | Recursão |
+
+Playlists do assunto: [Função](https://www.youtube.com/playlist?list=PL8iN9FQ7_jt45to9g75vZPFYlnjH3wXJS), [Função Recursiva](https://www.youtube.com/playlist?list=PL8iN9FQ7_jt689UWkf4wnWSHT_puJohh5) e [Ponteiros](https://www.youtube.com/playlist?list=PL8iN9FQ7_jt5_eMA_mn_4bdQMLjcnyeFs)
+
+**Complemento — CS50 em português** (canal oficial do CS50, curso de Introdução à Ciência da Computação de Harvard). Aula longa, ótima para ver o assunto com outra abordagem.
+
+| Vídeo | O que ajuda a entender |
+|---|---|
+| [Aula 4 — Memória](https://www.youtube.com/watch?v=DweS4KseeDE) | Ponteiros e memória explicados com desenhos (a parte de arquivos fica no final) |
+
+---
+
 ## Ver também
 
 - [[nivel-3-repeticao]] — pré-requisito

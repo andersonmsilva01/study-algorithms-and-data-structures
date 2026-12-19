@@ -298,6 +298,33 @@ int main(void) {
 
 ---
 
+## Vídeos recomendados
+
+> [!tip] Como usar
+> Leia primeiro a seção do guia e depois assista ao vídeo correspondente. Se ficar alguma dúvida, volte ao guia. Todos os links foram conferidos em 19/12/2026.
+
+**Em português — canal Programação Descomplicada** (Prof. André Backes, UFU). Aulas curtas, uma ideia por vídeo, com código em C.
+
+| Vídeo | O que ajuda a entender |
+|---|---|
+| [Aula 01 — Esqueleto de um programa em C](https://www.youtube.com/watch?v=GiCt0Cwcp-U) | Estrutura de um programa: `#include`, `main`, `return 0` |
+| [Aula 02 — Declaração de Variáveis](https://www.youtube.com/watch?v=q51cHsgRHU4) | Tipos e declaração de variáveis |
+| [Aula 03 — Comando printf](https://www.youtube.com/watch?v=07YPObbEpU8) | `printf` e os formatos `%d`, `%f`, `%c`, `%s` |
+| [Aula 04 — Comando scanf](https://www.youtube.com/watch?v=yQx8sD6vK6M) | `scanf` e o uso do `&` |
+| [Aula 07 — Operadores Aritméticos](https://www.youtube.com/watch?v=NsRwpFNZhJs) | Operadores `+ - * / %` |
+| [Aula 09 — Pré e Pós Incremento](https://www.youtube.com/watch?v=YbVmQKTuajY) | `i++` e `++i` |
+| [Aula 81 — Limpar o Buffer do Teclado](https://www.youtube.com/watch?v=ixk5RIqABjI) | Por que o `scanf` às vezes "pula" uma leitura |
+
+Playlist do assunto: [Linguagem C — Comandos Básicos](https://www.youtube.com/playlist?list=PL8iN9FQ7_jt7pMKtbgoc0uUQjoJK-3dYu)
+
+**Complemento — CS50 em português** (canal oficial do CS50, curso de Introdução à Ciência da Computação de Harvard). Aula longa, ótima para ver o assunto com outra abordagem.
+
+| Vídeo | O que ajuda a entender |
+|---|---|
+| [Aula 1 — C](https://www.youtube.com/watch?v=eepzDoovmAw) | Primeiro contato com C, compilação, variáveis, condicionais e laços |
+
+---
+
 ## Ver também
 
 - [[nivel-2-condicionais]] — próximo passo: tomar decisões

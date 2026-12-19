@@ -719,6 +719,42 @@ ENCADEADA: tamanho flexível, ponteiros, acesso sequencial.
 
 O aprendizado mais importante não é decorar o código. É entender e manter os **invariantes**: na lista, todos os ponteiros precisam formar uma cadeia válida, sem perder nós.
 
+## Vídeos recomendados
+
+> [!tip] Como usar
+> Leia primeiro a seção do guia e depois assista ao vídeo correspondente. Se ficar alguma dúvida, volte ao guia. Todos os links foram conferidos em 19/12/2026.
+
+**Em português — canal Programação Descomplicada** (Prof. André Backes, UFU). Aulas curtas, uma ideia por vídeo, com código em C.
+
+| Vídeo | O que ajuda a entender |
+|---|---|
+| [Aula 03 — Listas: Definição](https://www.youtube.com/watch?v=S6rOYN-UiAA) | O que é uma lista |
+| [Aula 04 — Lista Estática Sequencial](https://www.youtube.com/watch?v=rxVrRdF0MTE) | Lista com vetor (sequencial) |
+| [Aula 05 — Implementação da Lista Estática](https://www.youtube.com/watch?v=UCDCEjRDYrE) | Implementação da lista com vetor |
+| [Aula 06 — Informações da Lista Estática](https://www.youtube.com/watch?v=zO8JAxb1GmA) | Tamanho, cheia e vazia |
+| [Aula 07 — Inserção na Lista Estática](https://www.youtube.com/watch?v=IpL31ZkVZSI) | Inserir no início, no meio e no fim |
+| [Aula 08 — Remoção na Lista Estática](https://www.youtube.com/watch?v=3KwG_OAB98g) | Remover deslocando os elementos |
+| [Aula 60 — Alocação Dinâmica: Introdução](https://www.youtube.com/watch?v=ErOmueylikM) | Pré-requisito: alocação dinâmica |
+| [Aula 62 — Alocação Dinâmica: malloc()](https://www.youtube.com/watch?v=iU9CL5d-P5U) | Pré-requisito: `malloc` |
+| [Aula 10 — Lista Dinâmica Encadeada](https://www.youtube.com/watch?v=0BDMqra4D94) | Lista encadeada: ideia dos nós |
+| [Aula 11 — Implementação da Lista Dinâmica Encadeada](https://www.youtube.com/watch?v=wfC61zUVaos) | Implementação da lista encadeada |
+| [Aula 14 — Remoção da Lista Dinâmica Encadeada](https://www.youtube.com/watch?v=67KZx_Rcfgw) | Remover nós sem perder a cadeia |
+| [Aula 16 — Lista Dinâmica Duplamente Encadeada](https://www.youtube.com/watch?v=pWh_nJ66Rrk) | Lista duplamente encadeada |
+| [Aula 22 — Listas Circulares](https://www.youtube.com/watch?v=p8OxiV4FYK4) | Lista circular |
+
+Playlists: [Lista Sequencial Estática](https://www.youtube.com/playlist?list=PL8iN9FQ7_jt42Gd1GKeIVKL9NIvsH3_kE), [Lista Dinâmica Encadeada](https://www.youtube.com/playlist?list=PL8iN9FQ7_jt5L1c-bXpix5v0ValjahZw5) e [Alocação Dinâmica](https://www.youtube.com/playlist?list=PL8iN9FQ7_jt4d-7uQNQeh3JSkAieMQR5a)
+
+**Complemento — CS50 em português** (canal oficial do CS50, curso de Introdução à Ciência da Computação de Harvard). Aula longa, ótima para ver o assunto com outra abordagem.
+
+| Vídeo | O que ajuda a entender |
+|---|---|
+| [Aula 5 — Estruturas de Dados](https://www.youtube.com/watch?v=pttqNxchp9k) | Listas encadeadas desenhadas nó por nó |
+
+> [!note] Diferença em relação à lista
+> O código dos vídeos pode usar nomes de campos e uma organização diferentes dos da lista (por exemplo, a estrutura separada em arquivos `.h` e `.c`). Foque na ideia e nas operações, que são as mesmas do guia.
+
+---
+
 ## Ver também
 
 - [[nivel-7-pilhas]] e [[nivel-8-filas]] — as outras estruturas da mesma aula

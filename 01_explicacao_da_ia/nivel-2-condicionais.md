@@ -348,6 +348,27 @@ int main(void) {
 
 ---
 
+## Vídeos recomendados
+
+> [!tip] Como usar
+> Leia primeiro a seção do guia e depois assista ao vídeo correspondente. Se ficar alguma dúvida, volte ao guia. Todos os links foram conferidos em 19/12/2026.
+
+**Em português — canal Programação Descomplicada** (Prof. André Backes, UFU). Aulas curtas, uma ideia por vídeo, com código em C.
+
+| Vídeo | O que ajuda a entender |
+|---|---|
+| [Aula 11 — Operadores Relacionais](https://www.youtube.com/watch?v=kaivxmdkyTg) | `==`, `!=`, `<`, `>`, `<=`, `>=` |
+| [Aula 12 — Operadores Lógicos](https://www.youtube.com/watch?v=TlIEIMmutQo) | `&&`, `||`, `!` |
+| [Aula 13 — Comando if](https://www.youtube.com/watch?v=84mgFRR_ODo) | `if` |
+| [Aula 14 — Comando else](https://www.youtube.com/watch?v=YR-ku4OdPJU) | `else` |
+| [Aula 15 — Aninhamento if-else](https://www.youtube.com/watch?v=JBFgiNJevqc) | `if` dentro de `if` e `else if` |
+| [Aula 16 — Operador Ternário (?)](https://www.youtube.com/watch?v=lWUZWF1Ifbw) | Operador ternário `?:` |
+| [Aula 17 — Comando switch](https://www.youtube.com/watch?v=z395-PmpzlI) | `switch`, `case`, `break` e `default` |
+
+Playlist do assunto: [Linguagem C — Comandos Condicionais](https://www.youtube.com/playlist?list=PL8iN9FQ7_jt743RHi-JL4xbCcd7A3gvKF)
+
+---
+
 ## Ver também
 
 - [[nivel-1-fundamentos]] — pré-requisito

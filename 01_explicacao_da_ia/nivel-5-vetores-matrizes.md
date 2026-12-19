@@ -748,6 +748,35 @@ int main(void) {
 
 ---
 
+## Vídeos recomendados
+
+> [!tip] Como usar
+> Leia primeiro a seção do guia e depois assista ao vídeo correspondente. Se ficar alguma dúvida, volte ao guia. Todos os links foram conferidos em 19/12/2026.
+
+**Em português — canal Programação Descomplicada** (Prof. André Backes, UFU). Aulas curtas, uma ideia por vídeo, com código em C.
+
+| Vídeo | O que ajuda a entender |
+|---|---|
+| [Aula 25 — Array / Vetor](https://www.youtube.com/watch?v=CtM7o2rsTic) | Vetor: declaração e índices |
+| [Aula 26 — Array / Matriz](https://www.youtube.com/watch?v=3TP0e-bfdfw) | Matriz (linha e coluna) |
+| [Aula 28 — Inicialização de Arrays](https://www.youtube.com/watch?v=sTYLxyPszWQ) | Inicializar vetores e matrizes |
+| [Aula 29 — Somando um Array/Vetor](https://www.youtube.com/watch?v=daq2R-sWy50) | Somar os elementos de um vetor |
+| [Aula 30 — Maior valor de um Array/Vetor](https://www.youtube.com/watch?v=K7cfWrm21hg) | Achar o maior valor |
+| [Aula 31 — Strings: conceitos básicos](https://www.youtube.com/watch?v=5mJZh_ikDaQ) | String como vetor de `char` e o `'\0'` |
+| [Aula 32 — Strings: biblioteca string.h](https://www.youtube.com/watch?v=MEkrf1O_CIU) | `strlen`, `strcpy`, `strcmp`, `strcat` |
+| [Aula 49 — Função: Array como parâmetro](https://www.youtube.com/watch?v=SAhR1h3LpDY) | Passar vetor para função |
+| [Aula 58 — Ponteiros e Arrays](https://www.youtube.com/watch?v=w_BBUJWS-50) | Relação entre ponteiro e vetor |
+
+Playlists do assunto: [Array, Vetores e Matrizes](https://www.youtube.com/playlist?list=PL8iN9FQ7_jt7-7MEB-mkGNVY-t2ssK6B_) e [String](https://www.youtube.com/playlist?list=PL8iN9FQ7_jt5wH63bd8eubpj-CrG1Grp7)
+
+**Complemento — CS50 em português** (canal oficial do CS50, curso de Introdução à Ciência da Computação de Harvard). Aula longa, ótima para ver o assunto com outra abordagem.
+
+| Vídeo | O que ajuda a entender |
+|---|---|
+| [Aula 2 — Arrays](https://www.youtube.com/watch?v=vdCJU-1mB-A) | Arrays e strings vistos "por dentro" da memória |
+
+---
+
 ## Ver também
 
 - [[nivel-4-funcoes]] — pré-requisito (ponteiros)

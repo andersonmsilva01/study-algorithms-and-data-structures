@@ -392,6 +392,26 @@ int main(void) {
 
 ---
 
+## Vídeos recomendados
+
+> [!tip] Como usar
+> Leia primeiro a seção do guia e depois assista ao vídeo correspondente. Se ficar alguma dúvida, volte ao guia. Todos os links foram conferidos em 19/12/2026.
+
+**Em português — canal Programação Descomplicada** (Prof. André Backes, UFU). Aulas curtas, uma ideia por vídeo, com código em C.
+
+| Vídeo | O que ajuda a entender |
+|---|---|
+| [Aula 35 — Introdução as Estruturas (struct)](https://www.youtube.com/watch?v=MatsUCe5uZw) | O que é uma `struct` |
+| [Aula 36 — Trabalhando com estruturas (struct)](https://www.youtube.com/watch?v=CAnQ6i8OwJA) | Acessar campos com `.` |
+| [Aula 37 — Arrays de struct](https://www.youtube.com/watch?v=tbvo4QFyzqQ) | Vetor de `struct` |
+| [Aula 38 — Aninhamento de struct](https://www.youtube.com/watch?v=34_5n_NkDYU) | `struct` dentro de `struct` |
+| [Aula 42 — Comando Typedef](https://www.youtube.com/watch?v=JmarMwaT_KQ) | `typedef` |
+| [Aula 50 — Função: struct como parâmetro](https://www.youtube.com/watch?v=QuSHZ2IOYB4) | `struct` como parâmetro e o operador `->` |
+
+Playlist do assunto: [Struct, Union e Enum](https://www.youtube.com/playlist?list=PL8iN9FQ7_jt5jz5Pl5rWjKL3-o71kJ97E)
+
+---
+
 ## Ver também
 
 - [[nivel-5-vetores-matrizes]] — pré-requisito (vetores, strings, matrizes)

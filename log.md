@@ -1,5 +1,9 @@
 # Log da Wiki
 
+## [2026-12-19] revisão | Vídeos recomendados nas explicações
+
+Acrescentada a seção "Vídeos recomendados" antes de "Ver também" em todas as explicações de `01_explicacao_da_ia/` (níveis 1 a 10). Fonte principal em português: canal Programação Descomplicada (Prof. André Backes, UFU), cursos "Linguagem C" e "Estrutura de Dados em Linguagem C". Complemento: CS50x em português, no canal oficial do CS50 (Harvard). Os 94 vídeos e as 16 playlists foram conferidos (título e canal) em 19/12/2026.
+
 ## [2026-12-19] revisão | Pilha é a Lista 7 e fila é a Lista 8
 
 Corrigida a numeração: `lista8_pilha.pdf` → `lista7_pilha.pdf`, `lista7_fila.pdf` → `lista8_fila.pdf`, pastas `02_praticas/lista8_pilha/` → `lista7_pilha/` e `lista7_fila/` → `lista8_fila/`, explicações `nivel-8-pilhas.md` → `nivel-7-pilhas.md` e `nivel-7-filas.md` → `nivel-8-filas.md`. Registrado também o novo nome `lista9_listas.pdf`. Atualizados títulos, links, `index.md` e `AGENTS.md`. Os commits antigos das práticas continuam com os caminhos anteriores.

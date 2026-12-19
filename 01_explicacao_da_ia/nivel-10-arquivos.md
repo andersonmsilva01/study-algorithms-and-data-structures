@@ -1392,6 +1392,38 @@ fclose(arq);                                 /* fechar               */
 
 ---
 
+## Vídeos recomendados
+
+> [!tip] Como usar
+> Leia primeiro a seção do guia e depois assista ao vídeo correspondente. Se ficar alguma dúvida, volte ao guia. Todos os links foram conferidos em 19/12/2026.
+
+**Em português — canal Programação Descomplicada** (Prof. André Backes, UFU). Aulas curtas, uma ideia por vídeo, com código em C.
+
+| Vídeo | O que ajuda a entender |
+|---|---|
+| [Aula 66 — Arquivos: Introdução](https://www.youtube.com/watch?v=LNu-0bzxpos) | O que é um arquivo (seção 1) |
+| [Aula 67 — Arquivos: Arquivos texto e binário](https://www.youtube.com/watch?v=ueg-IE8cZH4) | Texto × binário (seção 1) |
+| [Aula 68 — Arquivos: Abrir e Fechar](https://www.youtube.com/watch?v=uYymG_oUPeY) | `fopen`, modos, `NULL` e `fclose` (seções 2 a 5) |
+| [Aula 69 — Arquivos: fputc()](https://www.youtube.com/watch?v=X6BcBhRCR8M) | Gravar caractere com `fputc` (seção 6.1) |
+| [Aula 70 — Arquivos: fgetc()](https://www.youtube.com/watch?v=FwW2T3jGvdg) | Ler caractere com `fgetc` (seção 7.1) |
+| [Aula 71 — Arquivos: Trabalhando com Arquivos](https://www.youtube.com/watch?v=WdZv1gCpDjg) | Juntando tudo num programa |
+| [Aula 72 — Arquivos: a constante EOF](https://www.youtube.com/watch?v=xN61MLUgkSg) | A constante `EOF` (seções 7.3 e 8) |
+| [Aula 77 — Arquivos: fprintf()](https://www.youtube.com/watch?v=4WlsKHHVda0) | Gravar formatado com `fprintf` (seção 6.2) |
+| [Aula 78 — Arquivos: fscanf()](https://www.youtube.com/watch?v=jnotzdaKjOI) | Ler formatado com `fscanf` (seção 7.2) |
+| [Aula 90 — Mau uso da função FEOF()](https://www.youtube.com/watch?v=2pNlbC_VN94) | Por que `while (!feof(arq))` dá problema (Padrão C, seção 8) |
+| [Aula 89 — Exercício: Lendo uma Lista de Compras de um arquivo](https://www.youtube.com/watch?v=K0mWGnqpyuo) | Exercício completo: ler uma lista de compras de um arquivo |
+| [Aula 81 — Limpar o Buffer do Teclado](https://www.youtube.com/watch?v=ixk5RIqABjI) | O ENTER que sobra depois do `scanf` (seção 9, exercício 20) |
+
+Playlist do assunto: [Linguagem C — Arquivos](https://www.youtube.com/playlist?list=PL8iN9FQ7_jt4TfE02fK7gCkYOzL4htaE2). Os vídeos de `fwrite`, `fread`, `fseek` e `rewind` dessa playlist são de arquivo binário e não caem na lista 10.
+
+**Complemento — CS50 em português** (canal oficial do CS50, curso de Introdução à Ciência da Computação de Harvard). Aula longa, ótima para ver o assunto com outra abordagem.
+
+| Vídeo | O que ajuda a entender |
+|---|---|
+| [Aula 4 — Memória](https://www.youtube.com/watch?v=DweS4KseeDE) | No final da aula: `fopen`, `fprintf` e leitura de arquivos |
+
+---
+
 ## Ver também
 
 - [[01_explicacao_da_ia/nivel-1-fundamentos|Nível 1 — Fundamentos]] (`printf`, `scanf`, formatos `%d`, `%f`, `%s`)
