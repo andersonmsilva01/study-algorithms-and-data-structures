@@ -1,12 +1,12 @@
 ---
-titulo: Nível 2 — Estruturas de Repetição
+titulo: Nível 3 — Estruturas de Repetição
 categoria: conceito
 tags: [loops, for, while, do-while, repeticao, intermediario]
 fontes: [Statements - cppreference.com.md]
 atualizado: 2026-07-01
 ---
 
-# Nível 2 — Estruturas de Repetição (Laços)
+# Nível 3 — Estruturas de Repetição (Laços)
 
 Aqui você ensina o programa a **repetir tarefas**. Em vez de copiar e colar a mesma instrução 100 vezes, você escreve uma vez dentro de um laço e diz "faça isso N vezes".
 
@@ -656,6 +656,6 @@ int main(void) {
 
 ## Ver também
 
-- [[nivel-1-condicionais]] — pré-requisito
-- [[nivel-3-funcoes]] — próximo: dividir o código em funções
+- [[nivel-2-condicionais]] — pré-requisito
+- [[nivel-4-funcoes]] — próximo: dividir o código em funções
 - [[../analises/roteiro-estudo-listas-ifmg]]

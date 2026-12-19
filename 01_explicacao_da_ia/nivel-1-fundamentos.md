@@ -1,12 +1,12 @@
 ---
-titulo: Nível 0 — Fundamentos de C
+titulo: Nível 1 — Fundamentos de C
 categoria: conceito
 tags: [fundamentos, printf, scanf, tipos, operadores, iniciante]
 fontes: [C language.md, Basic concepts.md, File input_output.md]
 atualizado: 2026-05-27
 ---
 
-# Nível 0 — Fundamentos de C
+# Nível 1 — Fundamentos de C
 
 Tudo que precisa antes de escrever qualquer programa em C: 
 - a estrutura de um programa
@@ -300,5 +300,5 @@ int main(void) {
 
 ## Ver também
 
-- [[nivel-1-condicionais]] — próximo passo: tomar decisões
+- [[nivel-2-condicionais]] — próximo passo: tomar decisões
 - [[../analises/roteiro-estudo-listas-ifmg]] — visão geral do plano

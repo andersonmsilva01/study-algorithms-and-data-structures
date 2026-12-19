@@ -1,12 +1,12 @@
 ---
-titulo: Nível 4 — Vetores, Strings e Matrizes
+titulo: Nível 5 — Vetores, Strings e Matrizes
 categoria: conceito
 tags: [vetores, arrays, matrizes, strings, avancado]
-fontes: [Declarations - cppreference.com.md, Null-terminated byte strings.md, lista5_extra.jpeg]
+fontes: [Declarations - cppreference.com.md, Null-terminated byte strings.md, lista5_vetor_extra.jpeg]
 atualizado: 2026-10-05
 ---
 
-# Nível 4 — Vetores, Strings e Matrizes
+# Nível 5 — Vetores, Strings e Matrizes
 
 Até agora você guardou **um valor por variável**. Aqui você aprende a guardar **muitos valores** juntos em uma única estrutura: vetores (arrays), strings (vetor de caracteres) e matrizes (vetores de vetores).
 
@@ -750,5 +750,5 @@ int main(void) {
 
 ## Ver também
 
-- [[nivel-3-funcoes]] — pré-requisito (ponteiros)
+- [[nivel-4-funcoes]] — pré-requisito (ponteiros)
 - [[../analises/roteiro-estudo-listas-ifmg]] — visão geral

@@ -1,12 +1,12 @@
 ---
-titulo: Nível 3 — Funções e Ponteiros
+titulo: Nível 4 — Funções e Ponteiros
 categoria: conceito
 tags: [funcoes, ponteiros, recursao, parametros, intermediario, avancado]
 fontes: [Functions - cppreference.com.md, Declarations - cppreference.com.md]
 atualizado: 2026-05-27
 ---
 
-# Nível 3 — Funções e Ponteiros
+# Nível 4 — Funções e Ponteiros
 
 Aqui você aprende a **organizar** o código em blocos reutilizáveis. Funções deixam o programa mais limpo, mais fácil de testar e evitam repetir lógica.
 
@@ -407,6 +407,6 @@ void incrementar(void) {
 
 ## Ver também
 
-- [[nivel-2-repeticao]] — pré-requisito
-- [[nivel-4-vetores-matrizes]] — próximo: estrutura de dados
+- [[nivel-3-repeticao]] — pré-requisito
+- [[nivel-5-vetores-matrizes]] — próximo: estrutura de dados
 - [[../analises/roteiro-estudo-listas-ifmg]]

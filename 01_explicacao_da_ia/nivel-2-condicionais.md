@@ -1,12 +1,12 @@
 ---
-titulo: Nível 1 — Estruturas Condicionais
+titulo: Nível 2 — Estruturas Condicionais
 categoria: conceito
 tags: [condicionais, if, else, switch, logica, intermediario]
 fontes: [Statements - cppreference.com.md, Expressions - cppreference.com.md]
 atualizado: 2026-05-27
 ---
 
-# Nível 1 — Estruturas Condicionais
+# Nível 2 — Estruturas Condicionais
 
 Aqui você ensina o programa a **tomar decisões**: "se isso, faça aquilo; senão, faça outra coisa". É o que diferencia uma calculadora de um programa "inteligente".
 
@@ -350,6 +350,6 @@ int main(void) {
 
 ## Ver também
 
-- [[nivel-0-fundamentos]] — pré-requisito
-- [[nivel-2-repeticao]] — próximo: laços
+- [[nivel-1-fundamentos]] — pré-requisito
+- [[nivel-3-repeticao]] — próximo: laços
 - [[../analises/roteiro-estudo-listas-ifmg]]

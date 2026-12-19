@@ -1,14 +1,14 @@
 ---
-titulo: Nível 5 — Structs (Registros)
+titulo: Nível 6 — Structs (Registros)
 categoria: conceito
 tags: [structs, registros, estruturas, typedef, ponteiros, avancado]
-fontes: [aula_struct.pdf, lista6_struct.pdf]
+fontes: [aula1_struct.pdf, lista6_struct.pdf]
 atualizado: 2026-06-28
 ---
 
-# Nível 5 — Structs (Registros)
+# Nível 6 — Structs (Registros)
 
-Até o [[nivel-4-vetores-matrizes|Nível 4]] você agrupou **vários valores do mesmo tipo** (vetores e matrizes — estruturas **homogêneas**). Agora você aprende a agrupar **valores de tipos diferentes** que descrevem **uma mesma coisa**: o registro (`struct`) — uma estrutura **heterogênea**.
+Até o [[nivel-5-vetores-matrizes|Nível 5]] você agrupou **vários valores do mesmo tipo** (vetores e matrizes — estruturas **homogêneas**). Agora você aprende a agrupar **valores de tipos diferentes** que descrevem **uma mesma coisa**: o registro (`struct`) — uma estrutura **heterogênea**.
 
 ---
 
@@ -394,7 +394,7 @@ int main(void) {
 
 ## Ver também
 
-- [[nivel-4-vetores-matrizes]] — pré-requisito (vetores, strings, matrizes)
-- [[nivel-3-funcoes]] — passagem por valor vs. referência, ponteiros
+- [[nivel-5-vetores-matrizes]] — pré-requisito (vetores, strings, matrizes)
+- [[nivel-4-funcoes]] — passagem por valor vs. referência, ponteiros
 - [[referencia-sintaxe-c]] — seções D.17 (estruturas), D.18 (uniões), D.19 (campos de bits)
 - [[../analises/roteiro-estudo-listas-ifmg]] — roteiro completo
