@@ -1,5 +1,9 @@
 # Log da Wiki
 
+## [2026-12-19] revisão | Pilha é a Lista 7 e fila é a Lista 8
+
+Corrigida a numeração: `lista8_pilha.pdf` → `lista7_pilha.pdf`, `lista7_fila.pdf` → `lista8_fila.pdf`, pastas `02_praticas/lista8_pilha/` → `lista7_pilha/` e `lista7_fila/` → `lista8_fila/`, explicações `nivel-8-pilhas.md` → `nivel-7-pilhas.md` e `nivel-7-filas.md` → `nivel-8-filas.md`. Registrado também o novo nome `lista9_listas.pdf`. Atualizados títulos, links, `index.md` e `AGENTS.md`. Os commits antigos das práticas continuam com os caminhos anteriores.
+
 ## [2026-12-19] revisão | Numeração dos níveis igual à das listas
 
 Renumeradas as explicações de `01_explicacao_da_ia/` para começar em 1 e acompanhar as listas: `nivel-1-fundamentos` … `nivel-6-structs`. Separada `nivel-6-pilhas-filas-listas.md` em `nivel-7-filas.md`, `nivel-8-pilhas.md` e `nivel-9-listas.md`; as seções comuns (visão geral, escolha da estrutura e roteiro) foram repetidas em cada uma, e complexidade, erros, correções dos slides, checklist e resumo ficaram só com a parte de cada estrutura. Renomeado `lista5_extra.jpeg` para `lista5_vetor_extra.jpeg`. Atualizados títulos, links internos, `index.md`, `AGENTS.md` e `02_praticas/dúvidas.md`. As entradas anteriores deste log mantêm os nomes antigos.

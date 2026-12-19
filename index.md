@@ -191,12 +191,12 @@
 | `00_material_aula_ifmg/atividades/lista5_vetor_matriz.pdf` | Lista 5: vetores e matrizes. Relacionada ao [[01_explicacao_da_ia/nivel-5-vetores-matrizes|Nível 5]]. |
 | `00_material_aula_ifmg/atividades/lista5_vetor_extra.jpeg` | Três exercícios extras de vetores, incorporados ao [[01_explicacao_da_ia/nivel-5-vetores-matrizes|Nível 5]]. |
 | `00_material_aula_ifmg/atividades/lista6_struct.pdf` | Lista 6: structs e registros. Relacionada ao [[01_explicacao_da_ia/nivel-6-structs|Nível 6]]. |
-| `00_material_aula_ifmg/atividades/lista7_fila.pdf` | Lista 7: filas. Relacionada ao [[01_explicacao_da_ia/nivel-7-filas|Nível 7]]. |
-| `00_material_aula_ifmg/atividades/lista8_pilha.pdf` | Lista 8: pilhas. Relacionada ao [[01_explicacao_da_ia/nivel-8-pilhas|Nível 8]]. |
-| `00_material_aula_ifmg/atividades/lista9_lista_vetor.pdf` | Lista 9: listas com vetor. Relacionada ao [[01_explicacao_da_ia/nivel-9-listas|Nível 9]] (o PDF ainda não foi incorporado à explicação). |
+| `00_material_aula_ifmg/atividades/lista7_pilha.pdf` | Lista 7: pilhas. Relacionada ao [[01_explicacao_da_ia/nivel-7-pilhas|Nível 7]]. |
+| `00_material_aula_ifmg/atividades/lista8_fila.pdf` | Lista 8: filas. Relacionada ao [[01_explicacao_da_ia/nivel-8-filas|Nível 8]]. |
+| `00_material_aula_ifmg/atividades/lista9_listas.pdf` | Lista 9: listas com vetor. Relacionada ao [[01_explicacao_da_ia/nivel-9-listas|Nível 9]] (o PDF ainda não foi incorporado à explicação). |
 | `00_material_aula_ifmg/atividades/lista10_arquivos.pdf` | Lista 10: 20 exercícios práticos de arquivos texto (`fopen`, `fclose`, `fputc`/`putc`, `fgetc`, `fprintf`, `fscanf`, `feof`/`EOF`). Relacionada ao [[01_explicacao_da_ia/nivel-10-arquivos|Nível 10]]. |
 | `00_material_aula_ifmg/aulas/aula1_struct.pdf` | Slides de structs/registros usados como base para o [[01_explicacao_da_ia/nivel-6-structs|Nível 6]]. |
-| `00_material_aula_ifmg/aulas/aula2_pilha_fila_lista.pdf` | Slides sobre pilhas, filas e listas usados como base para os níveis [[01_explicacao_da_ia/nivel-7-filas|7]], [[01_explicacao_da_ia/nivel-8-pilhas|8]] e [[01_explicacao_da_ia/nivel-9-listas|9]]. |
+| `00_material_aula_ifmg/aulas/aula2_pilha_fila_lista.pdf` | Slides sobre pilhas, filas e listas usados como base para os níveis [[01_explicacao_da_ia/nivel-7-pilhas|7]], [[01_explicacao_da_ia/nivel-8-filas|8]] e [[01_explicacao_da_ia/nivel-9-listas|9]]. |
 | `00_material_aula_ifmg/aulas/aula2_codigo_empilha.rtf` | Exemplo de implementação de operação de empilhamento. |
 | `00_material_aula_ifmg/aulas/aula3_arquivos.pdf` | Slides de arquivos em C: tipo `FILE`, texto × binário, modos de abertura, `fopen`/`fclose`, `fputc`, `fgetc`, `fprintf`, `fscanf` e exemplos. Base para o [[01_explicacao_da_ia/nivel-10-arquivos|Nível 10]]. |
 | `03_material_extra/doc_auxiliares/web_sintaxe_c.pdf` | "Apêndice D — Manual de Sintaxe da Linguagem C": referência rápida da sintaxe ANSI C. |
@@ -215,8 +215,8 @@ Material didático completo por nível, com explicações simples (analogias e l
 | [[01_explicacao_da_ia/nivel-4-funcoes|Nível 4 — Funções]] | Funções, parâmetros, passagem por valor vs. por referência, ponteiros essenciais e recursão. Base para a Lista 4. |
 | [[01_explicacao_da_ia/nivel-5-vetores-matrizes|Nível 5 — Vetores e Matrizes]] | Vetores, strings, matrizes 2D, Bubble Sort, transposta, multiplicação de matrizes e passagem de array para função. Base para a Lista 5. |
 | [[01_explicacao_da_ia/nivel-6-structs|Nível 6 — Structs]] | Registros (`struct`): declaração (`typedef`), acesso por campo, vetor de registros, struct aninhada e structs em funções. Base para a Lista 6. |
-| [[01_explicacao_da_ia/nivel-7-filas|Nível 7 — Filas]] | FIFO, fila circular com vetor, fila encadeada, remoção de ocorrências, round-robin e complexidade. Base para a Lista 7. |
-| [[01_explicacao_da_ia/nivel-8-pilhas|Nível 8 — Pilhas]] | LIFO, pilha com vetor, parênteses balanceados, expressão pós-fixada e complexidade. Base para a Lista 8. |
+| [[01_explicacao_da_ia/nivel-7-pilhas|Nível 7 — Pilhas]] | LIFO, pilha com vetor, parênteses balanceados, expressão pós-fixada e complexidade. Base para a Lista 7. |
+| [[01_explicacao_da_ia/nivel-8-filas|Nível 8 — Filas]] | FIFO, fila circular com vetor, fila encadeada, remoção de ocorrências, round-robin e complexidade. Base para a Lista 8. |
 | [[01_explicacao_da_ia/nivel-9-listas|Nível 9 — Listas]] | Lista com vetor, lista simplesmente e duplamente encadeada, lista ordenada, lista genérica com `void *` e complexidade. Base para a Lista 9. |
 | [[01_explicacao_da_ia/nivel-10-arquivos|Nível 10 — Arquivos]] | Arquivos texto: molde de abertura/verificação/fechamento, modos `r`/`w`/`a`, escrita e leitura, os 3 laços de leitura, receitas, armadilhas e gabarito completo da Lista 10. Preparação para a prova de arquivos. |
 | `03_material_extra/doc_auxiliares/web_sintaxe_c.pdf` | Referência rápida da sintaxe ANSI C. |
@@ -233,6 +233,6 @@ Material didático completo por nível, com explicações simples (analogias e l
 | 4 — Funções | `02_praticas/lista4_funcoes/` | `00_material_aula_ifmg/atividades/lista4_funcoes.pdf` |
 | 5 — Vetores e matrizes | `02_praticas/lista5_vetor_matriz/` | `00_material_aula_ifmg/atividades/lista5_vetor_matriz.pdf` |
 | 6 — Structs | `02_praticas/lista6_struct/` | `00_material_aula_ifmg/atividades/lista6_struct.pdf` |
-| 7 — Filas | `02_praticas/lista7_fila/` | `00_material_aula_ifmg/atividades/lista7_fila.pdf` |
-| 8 — Pilhas | `02_praticas/lista8_pilha/` | `00_material_aula_ifmg/atividades/lista8_pilha.pdf` |
+| 7 — Pilhas | `02_praticas/lista7_pilha/` | `00_material_aula_ifmg/atividades/lista7_pilha.pdf` |
+| 8 — Filas | `02_praticas/lista8_fila/` | `00_material_aula_ifmg/atividades/lista8_fila.pdf` |
 | 10 — Arquivos | `02_praticas/lista10_arquivos/` | `00_material_aula_ifmg/atividades/lista10_arquivos.pdf` |

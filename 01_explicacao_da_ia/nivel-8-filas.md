@@ -1,14 +1,14 @@
 ---
-titulo: Nível 7 — Filas
+titulo: Nível 8 — Filas
 categoria: conceito
 tags: [fila, fifo, fila-circular, encadeamento, ponteiros, estruturas-de-dados]
-fontes: [aula2_pilha_fila_lista.pdf, lista7_fila.pdf]
+fontes: [aula2_pilha_fila_lista.pdf, lista8_fila.pdf]
 atualizado: 2026-12-19
 ---
 
-# Nível 7 — Filas
+# Nível 8 — Filas
 
-Este material organiza o conteúdo de filas de `aula2_pilha_fila_lista.pdf` e `lista7_fila.pdf` e corresponde à Lista 7. A aula também trata de pilhas e listas, explicadas em [[nivel-8-pilhas|Nível 8 — Pilhas]] e [[nivel-9-listas|Nível 9 — Listas]]. A ideia central é simples: **a estrutura escolhida determina quais operações serão fáceis, rápidas ou restritas**.
+Este material organiza o conteúdo de filas de `aula2_pilha_fila_lista.pdf` e `lista8_fila.pdf` e corresponde à Lista 8. A aula também trata de pilhas e listas, explicadas em [[nivel-7-pilhas|Nível 7 — Pilhas]] e [[nivel-9-listas|Nível 9 — Listas]]. A ideia central é simples: **a estrutura escolhida determina quais operações serão fáceis, rápidas ou restritas**.
 
 ---
 
@@ -556,7 +556,7 @@ O aprendizado mais importante não é decorar o código. É entender e manter os
 
 ## Ver também
 
-- [[nivel-8-pilhas]] e [[nivel-9-listas]] — as outras estruturas da mesma aula
+- [[nivel-7-pilhas]] e [[nivel-9-listas]] — as outras estruturas da mesma aula
 - [[nivel-6-structs]] — `struct`, ponteiros e passagem por referência
 - [[nivel-5-vetores-matrizes]] — base das implementações com arranjo
 - [[nivel-4-funcoes]] — funções e parâmetros por ponteiro

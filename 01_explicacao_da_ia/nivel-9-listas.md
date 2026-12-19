@@ -8,7 +8,7 @@ atualizado: 2026-12-19
 
 # Nível 9 — Listas
 
-Este material organiza o conteúdo de listas de `aula2_pilha_fila_lista.pdf` e corresponde à Lista 9. A aula também trata de filas e pilhas, explicadas em [[nivel-7-filas|Nível 7 — Filas]] e [[nivel-8-pilhas|Nível 8 — Pilhas]]. A ideia central é simples: **a estrutura escolhida determina quais operações serão fáceis, rápidas ou restritas**.
+Este material organiza o conteúdo de listas de `aula2_pilha_fila_lista.pdf` e corresponde à Lista 9. A aula também trata de filas e pilhas, explicadas em [[nivel-8-filas|Nível 8 — Filas]] e [[nivel-7-pilhas|Nível 7 — Pilhas]]. A ideia central é simples: **a estrutura escolhida determina quais operações serão fáceis, rápidas ou restritas**.
 
 ---
 
@@ -721,7 +721,7 @@ O aprendizado mais importante não é decorar o código. É entender e manter os
 
 ## Ver também
 
-- [[nivel-7-filas]] e [[nivel-8-pilhas]] — as outras estruturas da mesma aula
+- [[nivel-7-pilhas]] e [[nivel-8-filas]] — as outras estruturas da mesma aula
 - [[nivel-6-structs]] — `struct`, ponteiros e passagem por referência
 - [[nivel-5-vetores-matrizes]] — base das implementações com arranjo
 - [[nivel-4-funcoes]] — funções e parâmetros por ponteiro

@@ -70,8 +70,8 @@ Toda vez que o usuário rodar o compilador C (`gcc`) em um arquivo de práticas:
 │   ├── nivel-4-funcoes.md
 │   ├── nivel-5-vetores-matrizes.md
 │   ├── nivel-6-structs.md
-│   ├── nivel-7-filas.md
-│   ├── nivel-8-pilhas.md
+│   ├── nivel-7-pilhas.md
+│   ├── nivel-8-filas.md
 │   ├── nivel-9-listas.md
 │   └── nivel-10-arquivos.md
 ├── 02_praticas/
@@ -86,8 +86,8 @@ Toda vez que o usuário rodar o compilador C (`gcc`) em um arquivo de práticas:
 │   ├── lista4_funcoes/
 │   ├── lista5_vetor_matriz/
 │   ├── lista6_struct/
-│   ├── lista7_fila/
-│   ├── lista8_pilha/
+│   ├── lista7_pilha/
+│   ├── lista8_fila/
 │   └── lista10_arquivos/
 ├── 03_material_extra/
 │   ├── doc_auxiliares/             ← manuais e materiais complementares
@@ -115,8 +115,8 @@ Toda vez que o usuário rodar o compilador C (`gcc`) em um arquivo de práticas:
 | 4 | `nivel-4-funcoes.md` | `lista4_funcoes/` | Lista 4 |
 | 5 | `nivel-5-vetores-matrizes.md` | `lista5_vetor_matriz/` | Lista 5 |
 | 6 | `nivel-6-structs.md` | `lista6_struct/` | Lista 6 |
-| 7 | `nivel-7-filas.md` | `lista7_fila/` | Lista 7 |
-| 8 | `nivel-8-pilhas.md` | `lista8_pilha/` | Lista 8 |
+| 7 | `nivel-7-pilhas.md` | `lista7_pilha/` | Lista 7 |
+| 8 | `nivel-8-filas.md` | `lista8_fila/` | Lista 8 |
 | 9 | `nivel-9-listas.md` | — | Lista 9 |
 | 10 | `nivel-10-arquivos.md` | `lista10_arquivos/` | Lista 10 |
 
