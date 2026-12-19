@@ -1,4 +1,4 @@
-nivel-0-fundamentos
+nivel-1-fundamentos
 
 - O retorno `int` do `main` é o **status code** que o programa devolve ao sistema operacional: `0` significa "executou sem erros".
 
@@ -18,7 +18,7 @@ nivel-0-fundamentos
 - explique isso melhor: quando operandos têm tipos diferentes, o "menor" é promovido. **Mas** se ambos forem inteiros, a divisão é inteira (descarta a parte fracionária).
 - explique melhor como usar os operadores aritmeticos no codigo, ficou vago.
 
-Nível 1 — Estruturas Condicionais
+Nível 2 — Estruturas Condicionais
 - me explique isso melhor:  **Limitação:** `switch` **não funciona com `float`, `double`, strings ou intervalos** (`case 1..5` não existe em C padrão). Para esses, use `if/else if`. só funciona com inteiros?
 - me de um explemo de codigo completo de operador ternario
 - significado da palavra fall-through

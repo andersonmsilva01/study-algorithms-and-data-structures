@@ -64,13 +64,16 @@ Toda vez que o usuário rodar o compilador C (`gcc`) em um arquivo de práticas:
 │   ├── atividades/                 ← listas de exercícios e atividades da disciplina
 │   └── aulas/                      ← slides, exemplos e materiais apresentados em aula
 ├── 01_explicacao_da_ia/
-│   ├── nivel-0-fundamentos.md
-│   ├── nivel-1-condicionais.md
-│   ├── nivel-2-repeticao.md
-│   ├── nivel-3-funcoes.md
-│   ├── nivel-4-vetores-matrizes.md
-│   ├── nivel-5-structs.md
-│   └── nivel-6-pilhas-filas-listas.md
+│   ├── nivel-1-fundamentos.md
+│   ├── nivel-2-condicionais.md
+│   ├── nivel-3-repeticao.md
+│   ├── nivel-4-funcoes.md
+│   ├── nivel-5-vetores-matrizes.md
+│   ├── nivel-6-structs.md
+│   ├── nivel-7-filas.md
+│   ├── nivel-8-pilhas.md
+│   ├── nivel-9-listas.md
+│   └── nivel-10-arquivos.md
 ├── 02_praticas/
 │   ├── 0.rascunho.c                ← arquivo para testes rápidos
 │   ├── 1.anotaçoes.txt             ← anotações gerais de prática
@@ -84,7 +87,8 @@ Toda vez que o usuário rodar o compilador C (`gcc`) em um arquivo de práticas:
 │   ├── lista5_vetor_matriz/
 │   ├── lista6_struct/
 │   ├── lista7_fila/
-│   └── lista8_pilha/
+│   ├── lista8_pilha/
+│   └── lista10_arquivos/
 ├── 03_material_extra/
 │   ├── doc_auxiliares/             ← manuais e materiais complementares
 │   └── doc_c_oficial/              ← referências da linguagem C e padrão ISO
@@ -105,13 +109,16 @@ Toda vez que o usuário rodar o compilador C (`gcc`) em um arquivo de práticas:
 
 | Nível | Explicação | Pasta de prática | Material principal |
 |---|---|---|---|
-| 0 | `nivel-0-fundamentos.md` | `lista1_basicos/` | Lista 1 |
-| 1 | `nivel-1-condicionais.md` | `lista2_condicionais/` | Lista 2 |
-| 2 | `nivel-2-repeticao.md` | `lista3_repeticao/` | Lista 3 |
-| 3 | `nivel-3-funcoes.md` | `lista4_funcoes/` | Lista 4 |
-| 4 | `nivel-4-vetores-matrizes.md` | `lista5_vetor_matriz/` | Lista 5 |
-| 5 | `nivel-5-structs.md` | `lista6_struct/` | Lista 6 |
-| 6 | `nivel-6-pilhas-filas-listas.md` | `lista7_fila/` e `lista8_pilha/` | Listas 7 e 8 |
+| 1 | `nivel-1-fundamentos.md` | `lista1_basicos/` | Lista 1 |
+| 2 | `nivel-2-condicionais.md` | `lista2_condicionais/` | Lista 2 |
+| 3 | `nivel-3-repeticao.md` | `lista3_repeticao/` | Lista 3 |
+| 4 | `nivel-4-funcoes.md` | `lista4_funcoes/` | Lista 4 |
+| 5 | `nivel-5-vetores-matrizes.md` | `lista5_vetor_matriz/` | Lista 5 |
+| 6 | `nivel-6-structs.md` | `lista6_struct/` | Lista 6 |
+| 7 | `nivel-7-filas.md` | `lista7_fila/` | Lista 7 |
+| 8 | `nivel-8-pilhas.md` | `lista8_pilha/` | Lista 8 |
+| 9 | `nivel-9-listas.md` | — | Lista 9 |
+| 10 | `nivel-10-arquivos.md` | `lista10_arquivos/` | Lista 10 |
 
 Os nomes da coluna **Explicação** são relativos a `01_explicacao_da_ia/`; os da coluna **Pasta de prática** são relativos a `02_praticas/`; e os materiais da disciplina ficam em `00_material_aula_ifmg/`.
 

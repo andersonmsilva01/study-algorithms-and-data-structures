@@ -1,5 +1,13 @@
 # Log da Wiki
 
+## [2026-12-19] revisão | Numeração dos níveis igual à das listas
+
+Renumeradas as explicações de `01_explicacao_da_ia/` para começar em 1 e acompanhar as listas: `nivel-1-fundamentos` … `nivel-6-structs`. Separada `nivel-6-pilhas-filas-listas.md` em `nivel-7-filas.md`, `nivel-8-pilhas.md` e `nivel-9-listas.md`; as seções comuns (visão geral, escolha da estrutura e roteiro) foram repetidas em cada uma, e complexidade, erros, correções dos slides, checklist e resumo ficaram só com a parte de cada estrutura. Renomeado `lista5_extra.jpeg` para `lista5_vetor_extra.jpeg`. Atualizados títulos, links internos, `index.md`, `AGENTS.md` e `02_praticas/dúvidas.md`. As entradas anteriores deste log mantêm os nomes antigos.
+
+## [2026-12-15] ingest | aula3_arquivos.pdf + lista10_arquivos.pdf
+
+Renomeados os arquivos novos para o padrão (`lista10_arquivos.pdf`, `aula3_arquivos.pdf`) e numeradas as aulas (`aula1_struct.pdf`, `aula2_pilha_fila_lista.pdf`, `aula2_codigo_empilha.rtf`). Criada `01_explicacao_da_ia/nivel-10-arquivos.md`, voltada à prova de arquivos: molde do programa, modos de abertura, escrita e leitura, os 3 laços de leitura, receitas, método de montagem, armadilhas (incluindo divergências dos slides: modo `"a"`, `char` com `EOF`, `gets`, `exit` sem `stdlib.h`, `conio.h`), plano de treino e gabarito dos 20 exercícios, compilados com `gcc -std=c11 -Wall -Wextra` e testados. Atualizados `index.md` e `AGENTS.md`.
+
 ## [2026-10-05] query | Por que o Bubble Sort usa TAMANHO - 1 passadas?
 
 Acrescentada ao exemplo fácil de `01_explicacao_da_ia/nivel-4-vetores-matrizes.md` a justificativa do limite do laço externo: após posicionar os maiores elementos, o menor já ocupa a posição restante. Incluída a contagem de três passadas com os valores 0, 1 e 2 e esclarecida a diferença entre o limite fixo e a parada antecipada.
